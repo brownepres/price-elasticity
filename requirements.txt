@@ -1,0 +1,11 @@
+backports.tarfile==1.2.0
+importlib-metadata==8.7.1
+ipykernel==7.2.0
+jaraco-context==6.1.0
+jaraco-functools==4.4.0
+jaraco.text==4.0.0
+pip-chill==1.0.3
+seaborn==0.13.2
+statsmodels==0.14.6
+tomli==2.4.0
+typing-extensions==4.15.0
